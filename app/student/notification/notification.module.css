@@ -1,0 +1,193 @@
+.container {
+	min-height: 100vh;
+	padding: 2rem;
+	background: var(--background);
+	color: var(--foreground);
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	margin-bottom: 2rem;
+}
+
+.header h1 {
+	color: var(--foreground);
+	font-size: 1.8rem;
+	font-weight: 700;
+	margin-bottom: 0.5rem;
+}
+
+.header p {
+	color: #b0b0b0;
+	font-size: 0.95rem;
+}
+
+.unreadCard {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.5rem;
+	min-width: 170px;
+	padding: 1rem 1.5rem;
+	background: #1a1a1a;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.unreadCard span {
+	color: #b0b0b0;
+	font-size: 0.85rem;
+}
+
+.unreadCard strong {
+	color: var(--secondary);
+	font-size: 1.8rem;
+}
+
+.notificationSection {
+	padding: 1.5rem;
+	background: #1a1a1a;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.sectionHeader {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 1.5rem;
+}
+
+.sectionHeader h2 {
+	color: var(--foreground);
+	font-size: 1.2rem;
+}
+
+.sectionHeader span {
+	color: #b0b0b0;
+	font-size: 0.85rem;
+}
+
+.notificationList {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.notificationCard {
+	padding: 1.25rem;
+	border: 1px solid #383838;
+	border-radius: 10px;
+	background: #202020;
+	transition:
+		background 0.2s ease,
+		border-color 0.2s ease;
+}
+
+.notificationCard:hover {
+	background: #292929;
+	border-color: #555555;
+}
+
+.unread {
+	background: #302a12;
+	border-color: var(--secondary);
+}
+
+.notificationContent {
+	width: 100%;
+}
+
+.titleRow {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	margin-bottom: 0.6rem;
+}
+
+.titleRow h3 {
+	color: var(--foreground);
+	font-size: 1rem;
+	font-weight: 700;
+}
+
+.unreadBadge {
+	padding: 0.3rem 0.65rem;
+	color: #ffffff;
+	background: var(--primary);
+	border-radius: 20px;
+	font-size: 0.7rem;
+	font-weight: 600;
+}
+
+.notificationContent p {
+	color: #b0b0b0;
+	font-size: 0.9rem;
+	line-height: 1.6;
+	margin-bottom: 0.8rem;
+}
+
+.notificationContent small {
+	color: #999999;
+	font-size: 0.8rem;
+}
+
+.empty {
+	padding: 3rem 1rem;
+	text-align: center;
+}
+
+.empty h3 {
+	color: var(--foreground);
+	margin-bottom: 0.5rem;
+}
+
+.empty p {
+	color: #b0b0b0;
+}
+
+.loading {
+	padding: 2rem;
+	text-align: center;
+	color: #b0b0b0;
+}
+
+.error {
+	padding: 1rem;
+	margin-bottom: 1.5rem;
+	color: #fca5a5;
+	background: #451b1b;
+	border: 1px solid #7f1d1d;
+	border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+	.container {
+		padding: 1.25rem;
+	}
+
+	.header {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+
+	.unreadCard {
+		width: 100%;
+	}
+
+	.sectionHeader {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.titleRow {
+		align-items: flex-start;
+	}
+}

@@ -1,0 +1,193 @@
+.container {
+	padding: 2rem;
+	min-height: 100vh;
+	background: var(--background);
+	color: var(--foreground);
+}
+
+.header {
+	margin-bottom: 2rem;
+}
+
+.header h1 {
+	font-size: 1.8rem;
+	font-weight: 700;
+	color: var(--foreground);
+}
+
+.header p {
+	margin-top: 0.4rem;
+	color: #b0b0b0;
+}
+
+.stats {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.5rem;
+	margin-bottom: 1.5rem;
+}
+
+.statCard,
+.contentCard {
+	background: #1a1a1a;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.statCard {
+	padding: 1.5rem;
+}
+
+.statCard span {
+	color: #b0b0b0;
+	font-size: 0.9rem;
+}
+
+.statCard h2 {
+	margin-top: 0.7rem;
+	font-size: 2rem;
+	color: var(--secondary);
+}
+
+.contentCard {
+	padding: 1.5rem;
+}
+
+.toolbar {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-bottom: 1.5rem;
+}
+
+.searchBox {
+	flex: 1;
+}
+
+.searchBox input,
+.filterBox select {
+	width: 100%;
+	padding: 0.8rem 1rem;
+	border: 1px solid #383838;
+	border-radius: 8px;
+	background: #242424;
+	color: var(--foreground);
+	font-family: inherit;
+	transition:
+		border-color 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.searchBox input:focus,
+.filterBox select:focus {
+	outline: none;
+	border-color: var(--secondary);
+	box-shadow: 0 0 0 3px rgba(251, 251, 115, 0.12);
+}
+
+.searchBox input::placeholder {
+	color: #777777;
+}
+
+.filterBox {
+	width: 220px;
+}
+
+.tableWrapper {
+	width: 100%;
+	overflow-x: auto;
+}
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+	text-align: left;
+}
+
+.table th,
+.table td {
+	padding: 1rem;
+	border-bottom: 1px solid #383838;
+	white-space: nowrap;
+}
+
+.table th {
+	background: #242424;
+	color: #b0b0b0;
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+.table td {
+	color: var(--foreground);
+	font-size: 0.9rem;
+}
+
+.table td strong {
+	font-weight: 600;
+}
+
+.table tbody tr:hover {
+	background: #292929;
+}
+
+.classList {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+}
+
+.classList span {
+	padding: 0.35rem 0.65rem;
+	border-radius: 20px;
+	background: #422f0b;
+	border: 1px solid #705214;
+	color: #fcd34d;
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+
+.footer {
+	margin-top: 1rem;
+	color: #999999;
+	font-size: 0.85rem;
+}
+
+.empty,
+.loading {
+	padding: 2rem;
+	text-align: center;
+	color: #999999;
+}
+
+.error {
+	padding: 1rem;
+	margin-bottom: 1rem;
+	border-radius: 8px;
+	background: #451b1b;
+	border: 1px solid #7f1d1d;
+	color: #fca5a5;
+}
+
+@media (max-width: 768px) {
+	.container {
+		padding: 1rem;
+	}
+
+	.stats {
+		grid-template-columns: 1fr;
+	}
+
+	.toolbar {
+		flex-direction: column;
+	}
+
+	.filterBox {
+		width: 100%;
+	}
+
+	.contentCard {
+		padding: 1rem;
+	}
+}

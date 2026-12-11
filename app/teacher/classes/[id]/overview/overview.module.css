@@ -1,0 +1,218 @@
+.container {
+	min-height: 100vh;
+	padding: 2rem;
+	background: var(--background);
+	color: var(--foreground);
+}
+
+.backButton {
+	padding: 0.7rem 1rem;
+	margin-bottom: 1.5rem;
+	border: 1px solid #383838;
+	border-radius: 8px;
+	background: #242424;
+	color: var(--foreground);
+	font-weight: 600;
+	cursor: pointer;
+	transition: 0.2s ease;
+}
+
+.backButton:hover {
+	background: var(--primary);
+	border-color: var(--primary);
+	color: #ffffff;
+}
+
+.header {
+	padding: 2rem;
+	margin-bottom: 2rem;
+	background: #1a1a1a;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header h1 {
+	margin-bottom: 0.75rem;
+	color: var(--foreground);
+	font-size: 1.8rem;
+}
+
+.header p {
+	margin-bottom: 1rem;
+	color: #b0b0b0;
+}
+
+.header small {
+	color: #999999;
+}
+
+.statisticsSection,
+.recordsSection {
+	padding: 1.5rem;
+	margin-bottom: 2rem;
+	background: #1a1a1a;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.statisticsSection h2,
+.recordsSection h2 {
+	margin-bottom: 1.5rem;
+	color: var(--foreground);
+	font-size: 1.2rem;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+.card {
+	padding: 1.5rem;
+	background: #242424;
+	border: 1px solid #383838;
+	border-radius: 10px;
+	transition:
+		transform 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.card:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card p {
+	margin-bottom: 0.75rem;
+	color: #b0b0b0;
+	font-size: 0.9rem;
+}
+
+.card h3 {
+	color: var(--secondary);
+	font-size: 1.7rem;
+}
+
+.tableWrapper {
+	width: 100%;
+	overflow-x: auto;
+}
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+	text-align: left;
+}
+
+.table th,
+.table td {
+	padding: 1rem;
+	border-bottom: 1px solid #383838;
+	font-size: 0.9rem;
+}
+
+.table th {
+	background: #242424;
+	color: #b0b0b0;
+	font-weight: 600;
+}
+
+.table td {
+	color: var(--foreground);
+}
+
+.table tbody tr:hover {
+	background: #292929;
+}
+
+.status {
+	display: inline-block;
+	padding: 0.35rem 0.7rem;
+	border-radius: 20px;
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+
+.present {
+	color: #86efac;
+	background: #14351f;
+}
+
+.absent {
+	color: #fca5a5;
+	background: #451b1b;
+}
+
+.late {
+	color: #fcd34d;
+	background: #422f0b;
+}
+
+.excused {
+	color: #93c5fd;
+	background: #172d49;
+}
+
+.empty,
+.loading {
+	padding: 2rem;
+	color: #999999;
+	text-align: center;
+}
+
+.error {
+	padding: 1rem;
+	margin-bottom: 1rem;
+	color: #fca5a5;
+	background: #451b1b;
+	border: 1px solid #7f1d1d;
+	border-radius: 8px;
+}
+
+@media (max-width: 1024px) {
+	.grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 768px) {
+	.container {
+		padding: 1rem;
+	}
+
+	.grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.header {
+		padding: 1.5rem;
+	}
+}
+
+@media (max-width: 480px) {
+	.grid {
+		grid-template-columns: 1fr;
+	}
+
+	.header h1 {
+		font-size: 1.4rem;
+	}
+
+	.card h3 {
+		font-size: 1.4rem;
+	}
+
+	.statisticsSection,
+	.recordsSection {
+		padding: 1rem;
+	}
+
+	.table th,
+	.table td {
+		padding: 0.75rem;
+		font-size: 0.85rem;
+	}
+}

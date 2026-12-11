@@ -1,0 +1,240 @@
+.container {
+	padding: 2.5rem 4rem;
+	min-height: 100vh;
+	background: var(--background);
+	color: var(--foreground);
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1.5rem;
+	margin-bottom: 2rem;
+}
+
+.header h1 {
+	color: var(--foreground);
+	font-size: 1.9rem;
+	font-weight: 700;
+	margin-bottom: 0.5rem;
+}
+
+.header p {
+	color: #b0b0b0;
+	font-size: 0.95rem;
+}
+
+.navigation {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.navigation h2 {
+	color: var(--foreground);
+	font-size: 1.1rem;
+	font-weight: 700;
+	min-width: 160px;
+	text-align: center;
+}
+
+.navigation button {
+	width: 40px;
+	height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid #383838;
+	border-radius: 8px;
+	background: #1a1a1a;
+	color: var(--secondary);
+	font-size: 1.2rem;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.navigation button:hover {
+	background: var(--primary);
+	color: #ffffff;
+	border-color: var(--primary);
+}
+
+.legend {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.8rem;
+	margin-bottom: 1.5rem;
+}
+
+.legend span {
+	padding: 0.5rem 0.9rem;
+	border-radius: 20px;
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+/* Calendar Layout */
+.calendar {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	background: #1a1a1a;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+.weekday {
+	padding: 1rem 0.5rem;
+	text-align: center;
+	font-weight: 700;
+	font-size: 0.85rem;
+	color: #ededed;
+	background: #242424;
+	border-bottom: 1px solid #383838;
+}
+
+.day {
+	min-height: 125px;
+	padding: 0.75rem;
+	border-right: 1px solid #383838;
+	border-bottom: 1px solid #383838;
+	overflow: hidden;
+	transition: background 0.2s ease;
+}
+
+.day:hover {
+	background: #292929;
+}
+
+.dayNumber {
+	display: block;
+	margin-bottom: 0.6rem;
+	color: #ededed;
+	font-weight: 700;
+	font-size: 0.9rem;
+}
+
+.record {
+	padding: 0.4rem 0.5rem;
+	margin-bottom: 0.35rem;
+	border-radius: 5px;
+	font-size: 0.7rem;
+	font-weight: 600;
+	overflow-wrap: anywhere;
+}
+
+/* Attendance Statuses */
+.present {
+	color: #86efac;
+	background: #14351f;
+}
+
+.absent {
+	color: #fca5a5;
+	background: #451b1b;
+}
+
+.late {
+	color: #fcd34d;
+	background: #422f0b;
+}
+
+.excused {
+	color: #93c5fd;
+	background: #172d49;
+}
+
+.loading,
+.empty {
+	padding: 2rem;
+	text-align: center;
+	color: #b0b0b0;
+}
+
+.error {
+	padding: 1rem;
+	margin-bottom: 1rem;
+	color: #fca5a5;
+	background: #451b1b;
+	border: 1px solid #7f1d1d;
+	border-radius: 8px;
+	font-size: 0.9rem;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+	.container {
+		padding: 2rem;
+	}
+
+	.day {
+		min-height: 110px;
+		padding: 0.55rem;
+	}
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+	.container {
+		padding: 1.25rem;
+	}
+
+	.header {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.navigation {
+		width: 100%;
+		justify-content: space-between;
+	}
+
+	.calendar {
+		overflow-x: auto;
+	}
+
+	.weekday {
+		font-size: 0.75rem;
+	}
+
+	.day {
+		min-height: 100px;
+		padding: 0.4rem;
+	}
+
+	.record {
+		font-size: 0.6rem;
+	}
+}
+
+@media (max-width: 480px) {
+	.navigation {
+		gap: 0.5rem;
+	}
+
+	.navigation h2 {
+		font-size: 0.95rem;
+		min-width: 120px;
+	}
+
+	.navigation button {
+		width: 35px;
+		height: 35px;
+	}
+
+	.day {
+		min-height: 85px;
+		padding: 0.3rem;
+	}
+
+	.dayNumber {
+		font-size: 0.8rem;
+	}
+
+	.record {
+		font-size: 0.55rem;
+		padding: 0.3rem;
+	}
+}

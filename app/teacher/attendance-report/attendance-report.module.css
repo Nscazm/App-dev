@@ -1,0 +1,192 @@
+.container {
+	padding: 30px;
+	min-height: 100%;
+	background: var(--background);
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 25px;
+}
+
+.header h1 {
+	color: var(--foreground);
+	font-size: 28px;
+	font-weight: 700;
+	margin-bottom: 8px;
+}
+
+.header p,
+.reportHeader p {
+	color: #b0b0b0;
+	font-size: 14px;
+}
+
+.filterCard {
+	background: #1a1a1a;
+	padding: 22px;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	margin-bottom: 25px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	max-width: 400px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.filterCard label {
+	color: var(--foreground);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.filterCard select {
+	padding: 12px;
+	border: 1px solid #383838;
+	border-radius: 8px;
+	background: #242424;
+	color: var(--foreground);
+	font-size: 14px;
+	outline: none;
+	transition:
+		border-color 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.filterCard select:focus {
+	border-color: var(--secondary);
+	box-shadow: 0 0 0 2px rgba(251, 251, 115, 0.12);
+}
+
+.reportHeader {
+	margin-bottom: 18px;
+}
+
+.reportHeader h2 {
+	color: var(--foreground);
+	font-size: 20px;
+	margin-bottom: 6px;
+}
+
+.tableContainer {
+	width: 100%;
+	overflow-x: auto;
+	background: #1a1a1a;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.tableContainer table {
+	width: 100%;
+	border-collapse: collapse;
+	min-width: 850px;
+}
+
+.tableContainer th,
+.tableContainer td {
+	padding: 16px;
+	text-align: left;
+	border-bottom: 1px solid #383838;
+	font-size: 13px;
+	white-space: nowrap;
+}
+
+.tableContainer th {
+	background: #242424;
+	color: #b0b0b0;
+	font-weight: 600;
+}
+
+.tableContainer td {
+	color: var(--foreground);
+}
+
+.tableContainer tbody tr:hover {
+	background: #292929;
+}
+
+.present {
+	color: #86efac !important;
+	font-weight: 600;
+}
+
+.absent {
+	color: #fca5a5 !important;
+	font-weight: 600;
+}
+
+.late {
+	color: #fcd34d !important;
+	font-weight: 600;
+}
+
+.excused {
+	color: #93c5fd !important;
+	font-weight: 600;
+}
+
+.message {
+	color: #b0b0b0;
+	margin: 20px 0;
+}
+
+.error {
+	color: #fca5a5;
+	background: #451b1b;
+	border: 1px solid #7f1d1d;
+	padding: 12px 16px;
+	border-radius: 8px;
+	margin-bottom: 20px;
+}
+
+.emptyState {
+	background: #1a1a1a;
+	border: 1px solid #383838;
+	border-radius: 12px;
+	padding: 35px;
+	text-align: center;
+}
+
+.emptyState h3 {
+	color: var(--foreground);
+	margin-bottom: 8px;
+}
+
+.emptyState p,
+.noData {
+	color: #999999;
+}
+
+.noData {
+	text-align: center !important;
+	padding: 30px !important;
+}
+
+.percentage {
+	color: var(--secondary) !important;
+	font-weight: 700;
+}
+
+@media (max-width: 768px) {
+	.container {
+		padding: 18px;
+	}
+
+	.header {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 10px;
+	}
+
+	.header h1 {
+		font-size: 23px;
+	}
+
+	.filterCard {
+		max-width: 100%;
+	}
+}
